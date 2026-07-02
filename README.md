@@ -34,6 +34,6 @@ The dashboard is based on UPI transaction data and is designed to monitor transa
 
 ## Files
 
-- Financial Auditing Automation.pbix
-- Dashboard Screenshot
+- Financial Auditing Dashboard.pbix
+- Financial Auditing Dashboard Screenshot
 - README.md
